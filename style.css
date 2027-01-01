@@ -1,0 +1,42 @@
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:16px;background:#fbebe5;color:#6d4a4c;font-family:Inter,sans-serif}
+.card{position:relative;width:min(100%,750px);min-height:480px;padding:52px 20px 24px;background:#fdf1ec;border:1px solid #f3d3cd;border-radius:22px;text-align:center}
+h1,label{font-family:"Playwrite US Modern",cursive;font-weight:300;color:#d9808e}
+h1{font-size:clamp(20px,4.6vw,30px);margin:18px 0 10px}label{display:block;font-size:clamp(12px,3vw,17px);margin:24px 0 14px}
+.bow{position:absolute;width:90px;pointer-events:none}.bow.left{left:24px;top:14px}.bow.top{width:72px;left:calc(50% - 36px);top:6px}
+.star{position:absolute;color:#f0bdb4;font-size:18px}.s1{right:9%;top:9%}.s2{left:7%;top:32%}.s3{right:5%;top:56%}.s4{left:9%;bottom:10%}
+.swatches{display:flex;justify-content:center;gap:clamp(2px,2.4vw,20px);margin-top:20px}
+.swatch{width:46px;height:104px;padding:0;background:none;border:2px solid transparent;border-radius:14px;cursor:pointer;position:relative}
+.swatch[aria-pressed=true]{border-color:#f4b8bf;background:#fde7e6}
+.candle{background:repeating-linear-gradient(150deg,var(--c) 0 9px,#fbe4dc 9px 15px);border:1px solid var(--c);border-radius:5px}
+.swatch .candle{position:absolute;left:calc(50% - 8px);bottom:8px;width:16px;height:68px}
+.candle:before{content:"";position:absolute;left:calc(50% - 1px);bottom:100%;width:2px;height:10%;background:#a45f62}
+.flame{position:absolute;left:10%;width:80%;bottom:107%;height:28%;border-radius:50%/65% 65% 35% 35%;background:radial-gradient(ellipse at 50% 70%,#fffbe0 25%,#ffd27a 70%);box-shadow:0 0 8px 2px #ffe0a6}
+textarea{width:min(100%,570px);padding:16px 20px;border:1px solid #e9c6c4;border-radius:12px;background:#fceae8;color:#6d4a4c;font:15px/1.5 Inter,sans-serif;resize:none}
+.pill{font:17px Lora,serif;color:#8f545c;background:#fdd8da;border:1px solid #f4b8bf;border-radius:30px;padding:13px 26px;cursor:pointer}
+.pill:disabled{opacity:.5}.end{display:block;margin:24px 0 0 auto}
+.link{display:block;margin:10px auto 0;background:none;border:0;color:#b9737b;font:14px Lora,serif;text-decoration:underline;cursor:pointer}
+.cake{position:relative;width:min(100%,540px);margin:72px auto 14px}.cake>img{display:block;width:100%}
+#candles{position:absolute;inset:0}
+#candles .candle{position:absolute;width:3.15%;height:23.5%;padding:0;cursor:pointer}
+#candles .candle:after{content:"";position:absolute;inset:-30% -35% 0}
+.candle:hover,.candle:focus{z-index:5}
+.tip{position:absolute;bottom:138%;left:50%;transform:translateX(var(--s));width:max-content;max-width:180px;padding:9px 16px;background:#fdeeee;border:1px solid #f4b8bf;border-radius:20px;font:13px/1.4 Inter,sans-serif;overflow-wrap:anywhere;visibility:hidden}
+.candle:hover .tip,.candle:focus .tip{visibility:visible}
+.burst{display:flex;justify-content:center;gap:12px;height:26px;margin-bottom:-36px}
+.burst i{width:4px;height:24px;border-radius:4px;background:#eb96a0}.burst i:first-child{transform:rotate(-30deg)}.burst i:last-child{transform:rotate(30deg)}
+@media(max-width:520px){.bow.left{width:54px;left:8px}.swatch{width:38px}}
+.switch{position:absolute;right:16px;top:16px;z-index:6;font:14px Lora,serif;padding:8px 14px;border-radius:30px;border:1px solid #f4b8bf;background:#fdd8da;color:#8f545c;cursor:pointer}
+.s1{top:18%}
+#list{list-style:none;padding:0;margin:16px auto 0;max-width:420px;text-align:left;font-size:14px}
+#list li{padding:5px 0;overflow-wrap:anywhere}#list li:before{content:"✦ ";color:var(--c)}
+body.night{background:#17142b;color:#eee6fa}
+.night .card{background:#221d3d;border-color:#463d6e}
+.night h1,.night label{color:#f6b8c8}.night .star{color:#f8dd9a}
+.night textarea,.night .tip{background:#2e2852;border-color:#6a5c98;color:#f4eefd}
+.night .pill,.night .switch{background:#4a3d70;border-color:#8875b5;color:#fbeefa}
+.night .link{color:#d8c4ee}.night .swatch[aria-pressed=true]{background:#393062;border-color:#b79fe0}
+.night .cake>img{filter:brightness(.88)}
+.actions{display:flex;justify-content:center;gap:12px;margin-top:16px}
+.swatches{margin-top:0}.swatch{height:90px}label{margin:12px 0 10px}
+#candles.out .flame{display:none}body,.card{transition:background-color .8s}
